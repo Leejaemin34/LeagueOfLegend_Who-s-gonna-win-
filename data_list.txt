@@ -1,0 +1,43 @@
+리그 종류: LPL, LEC, LCK, LTA NORTH, LTA SOUTH, LCP
+
+리그 수준 데이터
+
+    토너먼트 데이터:
+        평균 길이
+        평균 킬/게임
+
+    블루 / 레드 진영 승률, 첫 타워 파괴 확률
+
+    KDA 상위 5 선수
+
+    킬관여 상위 5 선수
+
+    분당 cs 상위 5 선수
+
+팀 수준 데이터
+    Games	Win rate	K:D	GPM	GDM	Game duration	Kills / game	Deaths / game	Towers killed	Towers lost	FB%	FT%	FOS%	DRAPG	DRA%	VGPG	HER%	ATAKHAN%	DRA@15	TD@15 	GD@15	PPG	NASHPG	NASH%	CSM	DPM	WPM	VWPM	WCPM
+
+선수 수준 데이터
+    Country	Games	Win rate	KDA	Avg kills	Avg deaths	Avg assists	CSM	GPM	KP%	DMG%	DPM	VSPM	Avg WPM	Avg WCPM	Avg VWPM	GD@15	CSD@15	XPD@15 	FB %	FB Victim	Penta Kills	Solo Kills
+
+챔피언 수준 데이터
+    Champion	Picks	Bans	PrioScore	Wins	Losses	Winrate	KDA	Avg BT	Avg RP	GT	CSM	DPM	GPM	CSD@15	GD@15	XPD@15
+
+매치 데이터
+    팀 수준
+        킬
+        파괴한 타워
+        드래곤
+        바론
+        골드
+        라인별 골드 분배(누가 더 자원을 많이 먹었나)
+        데미지 분배
+        정글 몬스터 점유율
+        밴한 챔피언
+
+    플레이어 수준
+        이름
+        챔피언
+        특성
+        스펠
+        아이템
